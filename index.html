@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html class="html" lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Главная страница</title>
+  <link rel="stylesheet" href="css/style.min.css">
+</head>
+
+<body class="page">
+  <div class="page__wrapper">
+    <main class="main">
+      <section class="section book">
+        <div class="container">
+          <div class="book__inner">
+            <a class="card" href="#" data-sort="1">
+              <div class="card-bg book__bg">
+                <div class="card-img book__img">
+                  <img class="book-cover" src="" alt="Главная картинка">
+                </div>
+              </div>
+              <div class="card-body card-body_big-gap">
+                <h2 class="card-title card-title_big book-title"></h2>
+                <h3 class="card-suptitle card-suptitle_big book-author"></h3>
+                <p class="card-text card-text_big card-text_truncate-2 book-description"></p>
+              </div>
+            </a>
+            <div class="book__popular book-popular hidden-scroll" data-sort-container="2"></div>
+          </div>
+          <div class="book-list" data-sort-container="list">
+            <div class="book-list__inner hidden-scroll"></div>
+          </div>
+          <div class="book__btn-block">
+            <a href="#" data-btn class="card-update">Перемешать</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="js/index.js" defer></script>
+</body>
+
+</html>
